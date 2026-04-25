@@ -1,0 +1,272 @@
+facts:
+  - id: wc-001
+    subject: wider-community
+    predicate: is_a
+    object: "network of interconnected environments for creating/distributing value through intelligent matching"
+    source: "Wider-Team-Board repo / Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-002
+    subject: wider-community
+    predicate: core_philosophy
+    object: "A person alone is just a talent, but with the community they become a force"
+    source: "Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-003
+    subject: wider-community
+    predicate: community_size
+    object: "~70 members (as of Jan 2026; org chart pending)"
+    source: "00-wider-strategy-roadmap.md"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-004
+    subject: wider-community
+    predicate: github_org
+    object: "github.com/Wider-Community"
+    source: "gh cli"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-005
+    subject: wider-network
+    predicate: is_environment
+    object: "operational execution layer — verified individuals/teams deliver missions"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-006
+    subject: wider-hub
+    predicate: is_environment
+    object: "B2B integration layer — smart grid of organizations"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-007
+    subject: wider-community-env
+    predicate: is_environment
+    object: "public-facing identity layer — living portfolios for individuals"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-008
+    subject: wider-marketplace
+    predicate: is_environment
+    object: "transaction layer for digital assets"
+    source: "Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-009
+    subject: wider-client-community-portal
+    predicate: is_environment
+    object: "client-facing entry point; value demonstration, engagement/conversion, discovery"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-010
+    subject: mujarrad-machine
+    predicate: is_machine
+    object: "data technology — collection, cleaning, structuring, governance"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-011
+    subject: recommendation-engine
+    predicate: is_machine
+    object: "AI matching for members/teams/tasks/assets"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-012
+    subject: people-machine
+    predicate: is_machine
+    object: "recruitment, talent evaluation, team formation; revenue via placements/outsourcing"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-013
+    subject: content-machine
+    predicate: is_machine
+    object: "marketing/product/training content at scale"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-014
+    subject: coding-machine
+    predicate: is_machine
+    object: "digital products, ERP, automation; validation-first approach"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-015
+    subject: wider-infrastructure
+    predicate: compute_capacity
+    object: "200-GPU supercomputer; monetized externally + internal research/dev"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-016
+    subject: wider-economy
+    predicate: dual_currency
+    object: "Credits (hard/monetary, pay for services) + Points (soft/trust, unlock governance) — NEVER convertible"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-017
+    subject: wider-economy
+    predicate: economic_philosophy
+    object: "time to value — stakeholders benefit BEFORE Wider captures return"
+    source: "Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-018
+    subject: wider-economy
+    predicate: accounting_model
+    object: "Machine-as-Cost-Center + Activity-Based Costing; milestone-based payments; shadow P&L per machine"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-019
+    subject: wider-economy
+    predicate: internal_transfer_pricing
+    object: "cost + 5-15% margin when machines serve other machines"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-020
+    subject: wider-governance
+    predicate: layer_1
+    object: "Wider Core Team — economic regulator, sets strategy/pricing/standards (compensated via salary/equity)"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-021
+    subject: wider-governance
+    predicate: layer_2
+    object: "Wider Interns — learning + supervised contribution; rewarded via Points + possible credits/stipends"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-022
+    subject: wider-governance
+    predicate: layer_3
+    object: "Wider Volunteers — trust building; rewarded primarily via Points"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-023
+    subject: wider-governance
+    predicate: layer_4
+    object: "Wider Network Members — core value execution; earn Credits (delivery) + Points (quality)"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-024
+    subject: wider-governance
+    predicate: layer_5
+    object: "Wider Client Staff — demand initiation, capital injection; milestone approvals trigger credit-to-revenue conversion"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-025
+    subject: wider-governance
+    predicate: layer_6
+    object: "Wider Hub Partners — regional expansion, revenue sharing/licensing model"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-026
+    subject: wider-philosophy
+    predicate: pillars
+    object: "Zero Waste, Zero Injustice, Merciful Welcome, AQWAM Technology, The Smith metaphor, Validation-First, Single Digital Identity"
+    source: "Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-027
+    subject: the-smith-metaphor
+    predicate: stages
+    object: "heat (exposure) → hammering (practice) → shaping (mentorship) → tempering (verification)"
+    source: "00-wider-strategy-roadmap.md"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-028
+    subject: wider-active-projects
+    predicate: includes
+    object: "Mujarrad (no-code/data platform), QUD (Quranic audio/data), AQWUM (human development tech)"
+    source: "Wider-Team-Board README"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-029
+    subject: wider-competition
+    predicate: framework_layers
+    object: "4 layers: Ecosystem-level, Environment-level, Institutional & Capital, Foundational Technology & Machines"
+    source: "00-wider-strategy-roadmap.md"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-030
+    subject: wider-rise
+    predicate: components
+    object: "Wider Ventures, Wider VC, Wider Smith (talent forging), Wider Grow"
+    source: "Wider Playbook.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-031
+    subject: wider-revenue-streams
+    predicate: includes
+    object: "Mission campaigns, Spotlight memberships, Contribution fees, Opportunity discovery, Multiplier commission (micro-teams), Licensing/IP, Training programs, Compute services, Digital transformation consulting"
+    source: "Wider Financial Eco Model.txt"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-032
+    subject: mujarrad-product
+    predicate: philosophy
+    object: "Powder vs Cement — flexible/reshapable unlike rigid (cement) tools. Nodes + Relationships + Modes"
+    source: "Onboarding Materials.md"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-033
+    subject: wider-team-board
+    predicate: github_repo
+    object: "github.com/Wider-Community/Wider-Team-Board — central knowledge base, onboarding, strategy docs"
+    source: "gh cli"
+    created: "2026-03-11"
+    status: active
+
+  - id: wc-034
+    subject: wider-strategy-docs
+    predicate: location
+    object: "Wider-Team-Board/Wider Ecosysem/Strategy/ — 27 documents covering ecosystem map, company profiles, presentations, value proposition"
+    source: "00-wider-strategy-roadmap.md"
+    created: "2026-03-11"
+    status: active

@@ -1,0 +1,7 @@
+# Paperclip ignore
+logs/
+data/backups/
+!data/latest.sql
+.DS_Store
+node_modules/
+*.log

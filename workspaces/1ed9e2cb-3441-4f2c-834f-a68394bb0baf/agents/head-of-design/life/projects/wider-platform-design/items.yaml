@@ -1,0 +1,104 @@
+entity: wider-platform-design
+type: project
+status: active
+
+facts:
+  - id: f001
+    content: "Paperclip company ID: 67fe75b7-54b1-4d9c-9f22-53e912209496"
+    date: 2026-03-11
+    status: active
+
+  - id: f002
+    content: "Head of Design agent ID: 3bc76325-75e4-433d-998e-7953eaf33436"
+    date: 2026-03-11
+    status: active
+
+  - id: f003
+    content: "Design docs live at /Users/omarhamdy/Developer/wider-platform/docs/"
+    date: 2026-03-11
+    status: active
+
+  - id: f004
+    content: "Brand identity source of truth: docs/BRAND-IDENTITY.md — covers colors, typography, spacing, motion, logo, icons, voice"
+    date: 2026-03-11
+    status: active
+
+  - id: f005
+    content: "Primary brand color: #5B4FCF (Wider Purple). Dark mode: #7B70E0"
+    date: 2026-03-11
+    status: active
+
+  - id: f006
+    content: "Accent color: #10B981 (Achievement Teal). Dark mode: #34D399"
+    date: 2026-03-11
+    status: active
+
+  - id: f007
+    content: "Typefaces: Plus Jakarta Sans (display/headings), Inter (body/UI), JetBrains Mono (code)"
+    date: 2026-03-11
+    status: active
+
+  - id: f008
+    content: "Design principle: dark-first. Dark mode is primary experience. Light mode is adaptation."
+    date: 2026-03-11
+    status: active
+
+  - id: f009
+    content: "Base spacing unit: 4px. All spacing is multiples of 4."
+    date: 2026-03-11
+    status: active
+
+  - id: f010
+    content: "Default border radius: 10px (--radius-lg). Cards use --radius-lg. Buttons use --radius-md (8px)."
+    date: 2026-03-11
+    status: active
+
+  - id: f011
+    content: "Component library: 14 atoms, 13 molecules, 8 organisms. All documented in UI-COMPONENT-LIBRARY.md."
+    date: 2026-03-11
+    status: active
+
+  - id: f012
+    content: "AI chat interface is a 3-panel layout: history sidebar (240px), chat view (flex), context panel (320px)."
+    date: 2026-03-11
+    status: active
+
+  - id: f013
+    content: "Onboarding north star: time-to-first-meaningful-action <= 5 minutes."
+    date: 2026-03-11
+    status: active
+
+  - id: f014
+    content: "Pricing plans: Free ($0), Pro ($19/mo or $15/mo annual), Team ($49/mo or $39/mo annual)."
+    date: 2026-03-11
+    status: active
+
+  - id: f015
+    content: "Illustration style: abstract geometric, node-and-edge (constellation/network metaphor). No people illustrations."
+    date: 2026-03-11
+    status: active
+
+  - id: f016
+    content: "Data viz color palette: --viz-1 #7B70E0, --viz-2 #34D399, --viz-3 #F59E0B, --viz-4 #60A5FA, --viz-5 #F472B6"
+    date: 2026-03-11
+    status: active
+
+  - id: f017
+    content: "Recommended charting library: Recharts (React). Alternative: Nivo."
+    date: 2026-03-11
+    status: active
+
+  - id: f018
+    content: "Usability testing plan requires Figma prototypes before execution can begin."
+    date: 2026-03-11
+    status: active
+
+  - id: f019
+    content: "20 illustrations specified. Phase 1 priority (MVP): 10 empty-state SVGs (IL-11 through IL-20)."
+    date: 2026-03-11
+    status: active
+
+  - id: f020
+    content: "All WID tasks (WID-104 to WID-117) completed in one heartbeat on 2026-03-11."
+    date: 2026-03-11
+    status: active
